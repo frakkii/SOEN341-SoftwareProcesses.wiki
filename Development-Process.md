@@ -28,11 +28,12 @@ Stories and acceptance tests are in the milestone of the sprint they were planne
 | `acceptance-test` | An acceptance test |
 | `ai-generated`, `human-generated` | Whether the story came from the AI-generated backlog or was proposed by the team |
 | `feature: ...` | The feature area (job seeker, recruiter postings, application dashboard, notifications, AI resume) |
+| `priority: high`, `priority: medium`, `priority: low` | P0: core features the guidelines require; P1: team-proposed features and extensions; P2: backlog ideas never scheduled. Tasks and acceptance tests take their story's priority, and the board's Priority field matches (recorded in Sprint 4) |
 | `enhancement`, `bug` | GitHub's defaults |
 
 ## Project board
 
-The [CareerConnect Project Board](https://github.com/users/frakkii/projects/3) has the columns **Backlog**, **To Do (this sprint)**, **In progress** and **Done**, plus **Priority** (P0 to P2) and **Size** (XS to XL) fields.
+The [CareerConnect Project Board](https://github.com/users/frakkii/projects/3) has the columns **Backlog**, **To Do (this sprint)**, **In progress** and **Done**, plus **Priority** (P0 to P2, matching the `priority:` labels) and **Size** (XS to XL) fields.
 
 ## Branches and pull requests
 
